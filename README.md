@@ -1,6 +1,6 @@
 # turbo-golang
 
-<!-- last-checked -->Last checked: 2026-12-07 (latest stable: go1.27.4)<!-- /last-checked -->
+<!-- last-checked -->Last checked: 2026-12-08 (latest stable: go1.27.5)<!-- /last-checked -->
 
 This repo contains helper scripts to build the Go standard library in different formats.
 
